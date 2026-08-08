@@ -1,0 +1,349 @@
+2026-08-09 00:03:10,388 - __main__ - INFO - Запуск Telegram-бота записи клиентов...
+2026-08-09 00:03:10,390 - __main__ - INFO - Бот остановлен пользователем.
+2026-08-09 00:56:31,799 - __main__ - INFO - Запуск Telegram-бота записи клиентов...
+2026-08-09 00:56:31,800 - database.database - INFO - Инициализация базы данных: C:\Users\amiss\OneDrive\Desktop\проект\бот для записи\bot\bot.db
+2026-08-09 00:56:31,845 - database.database - INFO - Таблицы БД успешно созданы / проверены
+2026-08-09 00:56:32,661 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-09 00:56:32,662 - scheduler.scheduler - INFO - APScheduler настроен: check_reminders каждые 60 секунд
+2026-08-09 00:56:32,665 - apscheduler.scheduler - INFO - Added job "Проверка напоминаний" to job store "default"
+2026-08-09 00:56:32,665 - apscheduler.scheduler - INFO - Scheduler started
+2026-08-09 00:56:32,666 - __main__ - INFO - Бот готов к работе. Начинаем polling.
+2026-08-09 00:56:47,539 - __main__ - INFO - Запуск Telegram-бота записи клиентов...
+2026-08-09 00:56:47,539 - database.database - INFO - Инициализация базы данных: C:\Users\amiss\OneDrive\Desktop\проект\бот для записи\bot\bot.db
+2026-08-09 00:56:47,551 - database.database - INFO - Таблицы БД успешно созданы / проверены
+2026-08-09 00:56:48,305 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-09 00:56:48,305 - scheduler.scheduler - INFO - APScheduler настроен: check_reminders каждые 60 секунд
+2026-08-09 00:56:48,311 - apscheduler.scheduler - INFO - Added job "Проверка напоминаний" to job store "default"
+2026-08-09 00:56:48,311 - apscheduler.scheduler - INFO - Scheduler started
+2026-08-09 00:56:48,311 - __main__ - INFO - Бот готов к работе. Начинаем polling.
+2026-08-09 00:56:51,209 - aiogram.dispatcher - INFO - Start polling
+2026-08-09 00:56:51,409 - aiogram.dispatcher - INFO - Run polling for bot @onetimebooking_bot id=8873294312 - 'запись клиентов'
+2026-08-09 00:56:54,724 - database.queries - INFO - Пользователь создан: telegram_id=797256731, role=admin
+2026-08-09 00:57:15,761 - aiogram.event - INFO - Update id=647025964 is not handled. Duration 21062 ms by bot id=8873294312
+2026-08-09 00:57:15,762 - aiogram.event - ERROR - Cause exception while process update id=647025964 by bot id=8873294312
+TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+Traceback (most recent call last):
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\connector.py", line 1109, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohappyeyeballs\impl.py", line 122, in start_connection
+    raise first_exception
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohappyeyeballs\impl.py", line 73, in start_connection
+    sock = await _connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohappyeyeballs\impl.py", line 208, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\asyncio\proactor_events.py", line 727, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\asyncio\windows_events.py", line 798, in _poll
+    value = callback(transferred, key, ov)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\asyncio\windows_events.py", line 594, in finish_connect
+    ov.getresult()
+OSError: [WinError 121] Превышен таймаут семафора
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\client\session\aiohttp.py", line 181, in make_request
+    async with session.post(
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\client.py", line 1360, in __aenter__
+    self._resp: _RetType = await self._coro
+                           ^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\client.py", line 663, in _request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\connector.py", line 538, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\connector.py", line 1050, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\connector.py", line 1384, in _create_direct_connection
+    raise last_exc
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\connector.py", line 1353, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\connector.py", line 1124, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 56, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\fsm\middleware.py", line 42, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 174, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\OneDrive\Desktop\проект\бот для записи\bot\handlers\start.py", line 51, in cmd_start
+    await message.answer(
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\methods\base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\client\bot.py", line 494, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\client\session\base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\client\session\aiohttp.py", line 188, in make_request
+    raise TelegramNetworkError(method=method, message=f"{type(e).__name__}: {e}")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-08-09 00:57:21,588 - aiogram.event - INFO - Update id=647025965 is not handled. Duration 21046 ms by bot id=8873294312
+2026-08-09 00:57:21,588 - aiogram.event - ERROR - Cause exception while process update id=647025965 by bot id=8873294312
+TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+Traceback (most recent call last):
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\connector.py", line 1109, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohappyeyeballs\impl.py", line 122, in start_connection
+    raise first_exception
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohappyeyeballs\impl.py", line 73, in start_connection
+    sock = await _connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohappyeyeballs\impl.py", line 208, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\asyncio\proactor_events.py", line 727, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\asyncio\windows_events.py", line 798, in _poll
+    value = callback(transferred, key, ov)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\asyncio\windows_events.py", line 594, in finish_connect
+    ov.getresult()
+OSError: [WinError 121] Превышен таймаут семафора
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\client\session\aiohttp.py", line 181, in make_request
+    async with session.post(
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\client.py", line 1360, in __aenter__
+    self._resp: _RetType = await self._coro
+                           ^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\client.py", line 663, in _request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\connector.py", line 538, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\connector.py", line 1050, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\connector.py", line 1384, in _create_direct_connection
+    raise last_exc
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\connector.py", line 1353, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\connector.py", line 1124, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 56, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\fsm\middleware.py", line 42, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 174, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\OneDrive\Desktop\проект\бот для записи\bot\handlers\start.py", line 51, in cmd_start
+    await message.answer(
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\methods\base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\client\bot.py", line 494, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\client\session\base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amiss\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\client\session\aiohttp.py", line 188, in make_request
+    raise TelegramNetworkError(method=method, message=f"{type(e).__name__}: {e}")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-08-09 00:57:22,209 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+2026-08-09 00:57:22,218 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8873294312)
+2026-08-09 00:57:23,396 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 8873294312)
+2026-08-09 00:57:23,608 - handlers.start - INFO - Admin 797256731 запустил бота
+2026-08-09 00:57:23,608 - aiogram.event - INFO - Update id=647025966 is handled. Duration 219 ms by bot id=8873294312
+2026-08-09 00:57:27,554 - aiogram.event - INFO - Update id=647025967 is handled. Duration 312 ms by bot id=8873294312
+2026-08-09 00:57:30,348 - aiogram.event - INFO - Update id=647025968 is handled. Duration 92 ms by bot id=8873294312
+2026-08-09 00:57:34,200 - aiogram.event - INFO - Update id=647025969 is handled. Duration 77 ms by bot id=8873294312
+2026-08-09 00:57:48,204 - aiogram.event - INFO - Update id=647025970 is handled. Duration 110 ms by bot id=8873294312
+2026-08-09 00:57:48,313 - apscheduler.executors.default - INFO - Running job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 00:58:48 +03)" (scheduled at 2026-08-09 00:57:48.305160+03:00)
+2026-08-09 00:57:48,356 - apscheduler.executors.default - INFO - Job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 00:58:48 +03)" executed successfully
+2026-08-09 00:57:50,405 - aiogram.event - INFO - Update id=647025971 is handled. Duration 313 ms by bot id=8873294312
+2026-08-09 00:57:51,828 - database.queries - INFO - Клиент создан: id=1, name=женя
+2026-08-09 00:57:51,909 - handlers.clients - INFO - Клиент добавлен: id=1, name=женя
+2026-08-09 00:57:52,014 - aiogram.event - INFO - Update id=647025972 is handled. Duration 203 ms by bot id=8873294312
+2026-08-09 00:57:54,817 - aiogram.event - INFO - Update id=647025973 is handled. Duration 186 ms by bot id=8873294312
+2026-08-09 00:57:56,223 - aiogram.event - INFO - Update id=647025974 is handled. Duration 202 ms by bot id=8873294312
+2026-08-09 00:58:00,410 - aiogram.event - INFO - Update id=647025975 is handled. Duration 63 ms by bot id=8873294312
+2026-08-09 00:58:01,943 - aiogram.event - INFO - Update id=647025976 is handled. Duration 202 ms by bot id=8873294312
+2026-08-09 00:58:05,758 - aiogram.event - INFO - Update id=647025977 is handled. Duration 297 ms by bot id=8873294312
+2026-08-09 00:58:06,659 - aiogram.event - INFO - Update id=647025978 is handled. Duration 155 ms by bot id=8873294312
+2026-08-09 00:58:08,566 - aiogram.event - INFO - Update id=647025979 is handled. Duration 296 ms by bot id=8873294312
+2026-08-09 00:58:11,378 - aiogram.event - INFO - Update id=647025980 is handled. Duration 407 ms by bot id=8873294312
+2026-08-09 00:58:48,317 - apscheduler.executors.default - INFO - Running job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 00:59:48 +03)" (scheduled at 2026-08-09 00:58:48.305160+03:00)
+2026-08-09 00:58:48,336 - apscheduler.executors.default - INFO - Job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 00:59:48 +03)" executed successfully
+2026-08-09 00:58:48,927 - aiogram.event - INFO - Update id=647025981 is handled. Duration 312 ms by bot id=8873294312
+2026-08-09 00:58:50,321 - aiogram.event - INFO - Update id=647025982 is handled. Duration 94 ms by bot id=8873294312
+2026-08-09 00:58:52,683 - aiogram.event - INFO - Update id=647025983 is handled. Duration 155 ms by bot id=8873294312
+2026-08-09 00:59:22,836 - aiogram.event - INFO - Update id=647025984 is handled. Duration 140 ms by bot id=8873294312
+2026-08-09 00:59:24,832 - aiogram.event - INFO - Update id=647025985 is handled. Duration 296 ms by bot id=8873294312
+2026-08-09 00:59:48,309 - apscheduler.executors.default - INFO - Running job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 01:00:48 +03)" (scheduled at 2026-08-09 00:59:48.305160+03:00)
+2026-08-09 00:59:48,460 - apscheduler.executors.default - INFO - Job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 01:00:48 +03)" executed successfully
+2026-08-09 01:00:48,322 - apscheduler.executors.default - INFO - Running job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 01:01:48 +03)" (scheduled at 2026-08-09 01:00:48.305160+03:00)
+2026-08-09 01:00:48,347 - apscheduler.executors.default - INFO - Job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 01:01:48 +03)" executed successfully
+2026-08-09 01:35:08,566 - __main__ - INFO - Запуск Telegram-бота записи клиентов...
+2026-08-09 01:35:08,568 - database.database - INFO - Инициализация базы данных: C:\Users\amiss\OneDrive\Desktop\проект\бот для записи\bot\bot.db
+2026-08-09 01:35:08,584 - database.database - INFO - Таблицы БД успешно созданы / проверены
+2026-08-09 01:35:09,388 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-09 01:35:09,389 - scheduler.scheduler - INFO - APScheduler настроен: check_reminders каждые 60 секунд
+2026-08-09 01:35:09,393 - apscheduler.scheduler - INFO - Added job "Проверка напоминаний" to job store "default"
+2026-08-09 01:35:09,393 - apscheduler.scheduler - INFO - Scheduler started
+2026-08-09 01:35:09,394 - __main__ - INFO - Бот готов к работе. Начинаем polling.
+2026-08-09 01:35:09,982 - aiogram.dispatcher - INFO - Start polling
+2026-08-09 01:35:10,175 - aiogram.dispatcher - INFO - Run polling for bot @onetimebooking_bot id=8873294312 - 'запись клиентов'
+2026-08-09 01:35:10,386 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+2026-08-09 01:35:10,407 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8873294312)
+2026-08-09 01:35:21,651 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 8873294312)
+2026-08-09 01:35:28,538 - handlers.start - INFO - Admin 797256731 запустил бота
+2026-08-09 01:35:28,539 - aiogram.event - INFO - Update id=647025986 is handled. Duration 155 ms by bot id=8873294312
+2026-08-09 01:35:35,857 - aiogram.event - INFO - Update id=647025987 is handled. Duration 203 ms by bot id=8873294312
+2026-08-09 01:35:37,531 - aiogram.event - INFO - Update id=647025988 is handled. Duration 219 ms by bot id=8873294312
+2026-08-09 01:35:40,071 - aiogram.event - INFO - Update id=647025989 is handled. Duration 296 ms by bot id=8873294312
+2026-08-09 01:35:52,417 - aiogram.event - INFO - Update id=647025990 is handled. Duration 110 ms by bot id=8873294312
+2026-08-09 01:36:04,921 - aiogram.event - INFO - Update id=647025991 is handled. Duration 62 ms by bot id=8873294312
+2026-08-09 01:36:09,390 - apscheduler.executors.default - INFO - Running job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 01:37:09 +03)" (scheduled at 2026-08-09 01:36:09.388132+03:00)
+2026-08-09 01:36:09,411 - apscheduler.executors.default - INFO - Job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 01:37:09 +03)" executed successfully
+2026-08-09 01:36:13,389 - aiogram.event - INFO - Update id=647025992 is handled. Duration 109 ms by bot id=8873294312
+2026-08-09 01:36:16,598 - aiogram.event - INFO - Update id=647025993 is handled. Duration 92 ms by bot id=8873294312
+2026-08-09 01:36:18,206 - aiogram.event - INFO - Update id=647025994 is handled. Duration 202 ms by bot id=8873294312
+2026-08-09 01:36:21,376 - database.queries - INFO - Запись создана: id=1, client_id=1
+2026-08-09 01:36:21,403 - services.google_calendar - WARNING - Google Calendar не подключен для user_id=1
+2026-08-09 01:36:21,418 - database.queries - INFO - Google sync: id=1, status=error
+2026-08-09 01:36:22,250 - aiogram.event - INFO - Update id=647025995 is handled. Duration 922 ms by bot id=8873294312
+2026-08-09 01:36:27,708 - aiogram.event - INFO - Update id=647025996 is handled. Duration 77 ms by bot id=8873294312
+2026-08-09 01:36:32,857 - aiogram.event - INFO - Update id=647025997 is handled. Duration 203 ms by bot id=8873294312
+2026-08-09 01:36:34,671 - aiogram.event - INFO - Update id=647025998 is handled. Duration 110 ms by bot id=8873294312
+2026-08-09 01:37:09,398 - apscheduler.executors.default - INFO - Running job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 01:38:09 +03)" (scheduled at 2026-08-09 01:37:09.388132+03:00)
+2026-08-09 01:37:09,416 - apscheduler.executors.default - INFO - Job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 01:38:09 +03)" executed successfully
+2026-08-09 01:37:23,905 - database.queries - INFO - Google-токены сохранены для user_id=1
+2026-08-09 01:37:23,910 - services.google_calendar - INFO - Google OAuth успешно завершён для user_id=1
+2026-08-09 01:37:24,238 - aiogram.event - INFO - Update id=647025999 is handled. Duration 1594 ms by bot id=8873294312
+2026-08-09 01:37:28,625 - aiogram.event - INFO - Update id=647026000 is handled. Duration 188 ms by bot id=8873294312
+2026-08-09 01:37:30,355 - aiogram.event - INFO - Update id=647026001 is handled. Duration 203 ms by bot id=8873294312
+2026-08-09 01:37:31,660 - aiogram.event - INFO - Update id=647026002 is handled. Duration 188 ms by bot id=8873294312
+2026-08-09 01:37:33,366 - aiogram.event - INFO - Update id=647026003 is handled. Duration 250 ms by bot id=8873294312
+2026-08-09 01:37:35,072 - aiogram.event - INFO - Update id=647026004 is handled. Duration 296 ms by bot id=8873294312
+2026-08-09 01:37:37,684 - aiogram.event - INFO - Update id=647026005 is handled. Duration 296 ms by bot id=8873294312
+2026-08-09 01:37:46,813 - aiogram.event - INFO - Update id=647026006 is handled. Duration 94 ms by bot id=8873294312
+2026-08-09 01:38:00,161 - aiogram.event - INFO - Update id=647026007 is handled. Duration 94 ms by bot id=8873294312
+2026-08-09 01:38:02,330 - database.queries - INFO - Запись перенесена: id=1
+2026-08-09 01:38:02,524 - aiogram.event - INFO - Update id=647026008 is handled. Duration 250 ms by bot id=8873294312
+2026-08-09 01:38:06,987 - aiogram.event - INFO - Update id=647026009 is handled. Duration 141 ms by bot id=8873294312
+2026-08-09 01:38:09,393 - apscheduler.executors.default - INFO - Running job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 01:39:09 +03)" (scheduled at 2026-08-09 01:38:09.388132+03:00)
+2026-08-09 01:38:09,411 - apscheduler.executors.default - INFO - Job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 01:39:09 +03)" executed successfully
+2026-08-09 01:38:13,573 - aiogram.event - INFO - Update id=647026010 is handled. Duration 110 ms by bot id=8873294312
+2026-08-09 01:38:18,825 - aiogram.event - INFO - Update id=647026011 is handled. Duration 110 ms by bot id=8873294312
+2026-08-09 01:39:09,402 - apscheduler.executors.default - INFO - Running job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 01:40:09 +03)" (scheduled at 2026-08-09 01:39:09.388132+03:00)
+2026-08-09 01:39:09,419 - apscheduler.executors.default - INFO - Job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 01:40:09 +03)" executed successfully
+2026-08-09 01:40:09,395 - apscheduler.executors.default - INFO - Running job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 01:41:09 +03)" (scheduled at 2026-08-09 01:40:09.388132+03:00)
+2026-08-09 01:40:09,414 - apscheduler.executors.default - INFO - Job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 01:41:09 +03)" executed successfully
+2026-08-09 01:41:09,393 - apscheduler.executors.default - INFO - Running job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 01:42:09 +03)" (scheduled at 2026-08-09 01:41:09.388132+03:00)
+2026-08-09 01:41:09,413 - apscheduler.executors.default - INFO - Job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 01:42:09 +03)" executed successfully
+2026-08-09 01:42:09,400 - apscheduler.executors.default - INFO - Running job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 01:43:09 +03)" (scheduled at 2026-08-09 01:42:09.388132+03:00)
+2026-08-09 01:42:09,420 - apscheduler.executors.default - INFO - Job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 01:43:09 +03)" executed successfully
+2026-08-09 01:43:09,389 - apscheduler.executors.default - INFO - Running job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 01:44:09 +03)" (scheduled at 2026-08-09 01:43:09.388132+03:00)
+2026-08-09 01:43:09,406 - apscheduler.executors.default - INFO - Job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 01:44:09 +03)" executed successfully
+2026-08-09 01:44:09,408 - apscheduler.executors.default - INFO - Running job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 01:45:09 +03)" (scheduled at 2026-08-09 01:44:09.388132+03:00)
+2026-08-09 01:44:09,428 - apscheduler.executors.default - INFO - Job "Проверка напоминаний (trigger: interval[0:01:00], next run at: 2026-08-09 01:45:09 +03)" executed successfully

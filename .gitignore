@@ -1,0 +1,28 @@
+# Environment & secrets
+.env
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Google OAuth tokens
+token.json
+credentials.json
+
+# OS
+.DS_Store
+Thumbs.db
